@@ -31,53 +31,53 @@
           "addressLocality": "Nice",
           "addressCountry": "FR"
         },
+        "telephone": "+33984809050",
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": [
+              "https://schema.org/Monday",
               "https://schema.org/Tuesday",
               "https://schema.org/Wednesday",
               "https://schema.org/Thursday"
             ],
-            "opens": "11:00",
-            "closes": "19:00"
+            "opens": "11:30",
+            "closes": "19:30"
           },
           {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": "https://schema.org/Friday",
             "opens": "15:00",
-            "closes": "20:00"
+            "closes": "19:30"
           },
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "https://schema.org/Saturday",
-              "https://schema.org/Sunday"
-            ],
+            "dayOfWeek": "https://schema.org/Saturday",
             "opens": "14:00",
-            "closes": "20:00"
+            "closes": "19:30"
           }
         ]
       }
     </script>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gilda+Display&amp;display=swap">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:wght@400;500&amp;display=swap">
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#accueil">Aller au contenu</a>
-    <p class="welcome">Bienvenue chez Artefact Parfumerie · Nice</p>
     <header class="header">
       <a class="brand" href="#accueil" aria-label="Artefact Parfumerie — Accueil">
-        <span class="brand-name">ARTEFACT</span>
-        <span class="brand-category">Parfumerie</span>
+        <img class="brand-mark" src="media/logo.jpg" alt="" width="640" height="360">
+        <span class="sr-only">Artefact Parfumerie</span>
       </a>
-      <nav class="navigation" aria-label="Navigation principale">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="navigation" aria-label="Navigation principale">
         <a class="header-link home-link" href="#accueil" aria-current="page">Accueil</a>
-        <a class="header-link" href="#maisons">Maisons</a>
+        <a class="header-link" href="#selection">Collection</a>
+        <a class="header-link" href="#collection-signature">Fiches parfums</a>
         <a class="header-link" href="#univers">Notre univers</a>
-        <a class="header-link" href="#avis">Avis clients</a>
-        <a class="header-link" href="#horaires">Horaires</a>
-        <a class="header-link" href="#boutique">Adresse</a>
         <a class="header-link" href="#contact">Contact</a>
       </nav>
     </header>
@@ -91,25 +91,124 @@
             Découvrez notre univers de parfumerie de niche au cœur de Nice,
             à seulement deux minutes de l’Hôtel Negresco et du bord de mer.
           </p>
+          <div class="hero-actions">
+            <a class="cta" href="#selection">Découvrir la collection</a>
+            <a class="cta-secondary" href="#boutique">Visiter la boutique</a>
+          </div>
         </div>
-        <div class="visual" aria-hidden="true">
-          <img class="hero-photo" src="accueil.webp" alt="" width="680" height="510" fetchpriority="high">
-          <p class="visual-caption">L’art du parfum</p>
-        </div>
+        <p class="welcome">Bienvenue chez Artefact Parfumerie · Nice</p>
+        <a class="scroll-cue" href="#selection" aria-label="Découvrir la suite de la page"></a>
       </section>
-      <section class="info-section" id="maisons" aria-labelledby="houses-title">
-        <h2 id="houses-title">Nos maisons</h2>
-        <ul class="houses">
-          <li>
-            <img class="house-logo" src="logo-gamalion.png" alt="Logo Gamalion Paris" width="268" height="234" loading="lazy" decoding="async">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">Une maison, une signature</p>
+        <h2 id="intro-title" class="statement">Une sélection de parfums de niche, à découvrir sans précipitation, au cœur de Nice.</h2>
+      </section>
+      <section class="info-section collection-signature" id="collection-signature" aria-labelledby="signature-title">
+        <p class="eyebrow">Collection signature</p>
+        <h2 id="signature-title">Trois parfums à découvrir</h2>
+        <ul class="signature-grid">
+          <li class="signature-card">
+            <div class="signature-media">
+              <img class="signature-photo" src="media/parfums/turath.png" alt="Flacon de Dubai Turath, The Spirit of Dubai" width="600" height="600" loading="lazy" decoding="async">
+              <p class="signature-notes">Bergamote · Rose de Damas · Vanille · Cuir</p>
+            </div>
+            <h3>Dubai Turath</h3>
+            <p class="signature-family">Orientale / Ambrée</p>
+            <a class="button signature-button" href="parfums/turath.html">Découvrir</a>
           </li>
-          <li>
-            <img class="house-logo" src="logo-new-notes.png" alt="Logo New Notes" width="440" height="265" loading="lazy" decoding="async">
+          <li class="signature-card">
+            <div class="signature-media">
+              <img class="signature-photo" src="media/parfums/bissap-niogomera.jpg" alt="Flacon de Bissap Niogomera, Gamalion Paris" width="600" height="600" loading="lazy" decoding="async">
+              <p class="signature-notes">Cassis · Hibiscus · Rose · Ambre</p>
+            </div>
+            <h3>Bissap Niogomera</h3>
+            <p class="signature-family">Florale / Fruitée</p>
+            <a class="button signature-button" href="parfums/bissap-niogomera.html">Découvrir</a>
           </li>
-          <li>
-            <img class="house-logo house-logo--dark" src="logo-attar.svg" alt="Logo Attar Al Has" width="730" height="107" loading="lazy" decoding="async">
+          <li class="signature-card">
+            <div class="signature-media">
+              <img class="signature-photo" src="media/parfums/royal-bourbon.jpg" alt="Flacon de Royal Bourbon, Plume Impression" width="600" height="600" loading="lazy" decoding="async">
+              <p class="signature-notes">Cannelle · Poivre · Rhum · Vanille</p>
+            </div>
+            <h3>Royal Bourbon</h3>
+            <p class="signature-family">Épicée</p>
+            <a class="button signature-button" href="parfums/royal-bourbon.html">Découvrir</a>
           </li>
         </ul>
+      </section>
+      <section class="info-section philosophy" id="philosophie" aria-labelledby="philosophy-title">
+        <p class="eyebrow">Artefact Parfumerie</p>
+        <h2 id="philosophy-title">Notre philosophie</h2>
+        <div class="philosophy-text">
+          <p>Artefact Parfumerie est avant tout une passion pour la parfumerie de niche : une envie de faire découvrir des créations rares et des parfumeurs singuliers, loin des grandes séries.</p>
+          <blockquote class="philosophy-quote">Le parfum est la mémoire des sens : il prolonge l’instant et révèle une part de soi.</blockquote>
+          <p>Chaque flacon de notre sélection est choisi pour ce qu’il raconte. Dans notre boutique niçoise, nous prenons le temps d’écouter, de faire sentir et d’accompagner chacun vers la fragrance qui lui ressemble.</p>
+          <p>Entrer chez Artefact, c’est vivre un voyage sensoriel, de la floralité à l’ambre, en passant par les notes boisées, fraîches et épicées.</p>
+        </div>
+      </section>
+      <section class="info-section brands" id="selection" aria-labelledby="brands-title">
+        <p class="eyebrow">Parfumeurs sélectionnés</p>
+        <h2 id="brands-title">Disponibles à la vente en boutique</h2>
+        <div class="review-carousel brand-carousel loop-carousel" data-carousel>
+          <div class="carousel-track" role="region" tabindex="0" aria-roledescription="carrousel" aria-label="Parfumeurs sélectionnés et disponibles à la vente">
+            <article class="brand-tile"><img class="brand-logo" src="logo-gamalion.png" alt="Gamalion Paris" width="268" height="234" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-new-notes.png" alt="New Notes" width="440" height="265" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo brand-logo--dark" src="logo-attar.svg" alt="Attar Al Has" width="730" height="107" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-plume-impression.png" alt="Plume Impression" width="1205" height="430" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-nicolai-paris.svg" alt="Nicolai Paris" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-perestish.png" alt="Péristish" width="500" height="500" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-badar.png" alt="Badar" width="1250" height="1250" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-spirit-of-dubai.png" alt="Spirit of Dubai" width="153" height="149" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-gerini.png" alt="Gergini di Toscana" width="120" height="120" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><h3>Maison Label</h3></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-bon-parfumeur.png" alt="Bon Parfumeur" width="440" height="38" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-jousset.webp" alt="Jousse" width="600" height="237" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-orens.jpg" alt="Orens" width="148" height="148" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-unika.png" alt="UniKa" width="2720" height="1193" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-masque-milano.webp" alt="Masque Milano" width="640" height="200" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-stephanie-de-bruijn.png" alt="Stéphanie de Bruijn" width="1283" height="205" loading="lazy" decoding="async"></article>
+            <article class="brand-tile"><img class="brand-logo" src="logo-lorenzo-pazzaglia.png" alt="Lorenzo Pazzaglia" width="550" height="480" loading="lazy" decoding="async"></article>
+          </div>
+          <div class="review-controls">
+            <button type="button" class="review-button" data-step="-1" aria-label="Parfumeurs précédents">←</button>
+            <button type="button" class="review-button" data-step="1" aria-label="Parfumeurs suivants">→</button>
+          </div>
+        </div>
+      </section>
+      <section class="info-section hashtag" id="hashtag" aria-labelledby="hashtag-title">
+        <p class="eyebrow">Suivez-nous</p>
+        <h2 id="hashtag-title">#ARTEFACTPARFUMERIE</h2>
+        <p class="hashtag-intro">N’hésitez pas à nous suivre et à nous identifier sur vos photos.</p>
+        <div class="hashtag-social">
+          <a class="cta" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (nouvel onglet)</span></a>
+          <a class="cta cta-outline" href="https://www.tiktok.com/@artefact.parfumerie" target="_blank" rel="noopener">TikTok<span class="visually-hidden"> (nouvel onglet)</span></a>
+        </div>
+        <div class="hashtag-grid hashtag-grid--photos">
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-01.jpg" alt="Publication Instagram n°1 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-02.jpg" alt="Publication Instagram n°2 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-03.jpg" alt="Publication Instagram n°3 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-04.jpg" alt="Publication Instagram n°4 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-06.jpg" alt="Publication Instagram n°5 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-07.jpg" alt="Publication Instagram n°6 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-08.jpg" alt="Publication Instagram n°7 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+          <a class="hashtag-tile hashtag-tile--photo" href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">
+            <img src="media/instagram-09.jpg" alt="Publication Instagram n°8 d’Artefact Parfumerie, nouvel onglet" loading="lazy" decoding="async">
+          </a>
+        </div>
       </section>
       <section class="boutique-story" id="univers" aria-labelledby="story-title">
         <div class="story-layout">
@@ -127,32 +226,66 @@
             <p class="eyebrow">Un lieu à découvrir</p>
             <h2 id="story-title">L’univers Artefact</h2>
             <p>Des lignes épurées, des niches en arc et des flacons à découvrir : entrez dans l’univers d’Artefact Parfumerie.</p>
-            <p>Notre boutique de parfumerie de niche vous accueille au 9 rue de Rivoli à Nice, à deux minutes de l’Hôtel Negresco et du bord de mer.</p>
+            <p>Chaque niche met en valeur un flacon, pour une découverte calme et sans précipitation.</p>
             <a class="directions" href="#boutique">Préparer votre visite →</a>
           </div>
         </div>
       </section>
-      <section class="info-section" id="avis" aria-labelledby="reviews-title">
+      <section class="info-section families" id="familles" aria-labelledby="families-title">
+        <p class="eyebrow">L’expérience olfactive</p>
+        <h2 id="families-title">Cinq familles, une infinité de signatures</h2>
+        <ul class="families-grid">
+          <li class="family"><h3>Florale</h3><p>Des notes de fleurs blanches et de rose, délicates et lumineuses.</p></li>
+          <li class="family"><h3>Boisée</h3><p>Vétiver, cèdre et santal, pour une présence sobre et profonde.</p></li>
+          <li class="family"><h3>Orientale / Ambrée</h3><p>Ambre, vanille et épices chaudes, enveloppantes.</p></li>
+          <li class="family"><h3>Fraîche</h3><p>Agrumes, notes aromatiques et accords marins, pour la lumière du sud.</p></li>
+          <li class="family"><h3>Épicée</h3><p>Poivre, cardamome et safran, pour un caractère affirmé.</p></li>
+        </ul>
+      </section>
+      <section class="info-section reviews" id="avis" aria-labelledby="reviews-title">
+        <p class="eyebrow">Avis Google</p>
         <h2 id="reviews-title">Les retours de nos visiteurs</h2>
         <div class="review-summary">
-          <p class="review-rating">5 / 5 <span>sur Google · 3 avis</span></p>
-          <p>Nos visiteurs apprécient l’accueil chaleureux, la découverte olfactive et notre sélection de parfums de niche.</p>
-          <ul class="review-themes">
-            <li>
-              <h3>Un accueil apprécié</h3>
-              <p>Les visiteurs soulignent la convivialité de l’équipe et la qualité de l’accueil.</p>
-            </li>
-            <li>
-              <h3>Une découverte sensorielle</h3>
-              <p>La découverte des parfums est décrite comme un moment agréable en boutique.</p>
-            </li>
-            <li>
-              <h3>Une sélection de niche</h3>
-              <p>La passion de l’équipe et la qualité des marques proposées sont mises en avant.</p>
-            </li>
-          </ul>
+          <p class="review-rating">
+            <span class="review-stars" aria-hidden="true">★★★★★</span>
+            5 / 5 <span>sur Google · 11 avis</span>
+          </p>
+          <p class="review-intro">Une sélection des avis les plus pertinents : accueil chaleureux, conseils, parfums de niche introuvables ailleurs et expérience sensorielle.</p>
+          <div class="review-carousel loop-carousel reviews-carousel" data-carousel>
+            <div class="carousel-track" role="region" tabindex="0" aria-roledescription="carrousel" aria-label="Avis clients">
+              <article class="review-card">
+                <p class="review-stars" role="img" aria-label="5 sur 5">★★★★★</p>
+                <p>Un accueil chaleureux et des conseils professionnels pour bien choisir son parfum.</p>
+                <p class="review-meta">Avis de décembre 2026</p>
+              </article>
+              <article class="review-card">
+                <p class="review-stars" role="img" aria-label="5 sur 5">★★★★★</p>
+                <p>Une vraie boutique tenue par des passionnés, avec une sélection de marques très qualitatives.</p>
+                <p class="review-meta">Avis d’octobre 2026</p>
+              </article>
+              <article class="review-card">
+                <p class="review-stars" role="img" aria-label="5 sur 5">★★★★★</p>
+                <p>Un super moment avec une équipe très accueillante, une véritable expérience sensorielle.</p>
+                <p class="review-meta">Avis d’octobre 2026</p>
+              </article>
+              <article class="review-card">
+                <p class="review-stars" role="img" aria-label="5 sur 5">★★★★★</p>
+                <p>Un vendeur très attentif, une sélection de produits qualitative et un excellent service client.</p>
+                <p class="review-meta">Avis de décembre 2026</p>
+              </article>
+              <article class="review-card">
+                <p class="review-stars" role="img" aria-label="5 sur 5">★★★★★</p>
+                <p>Des parfums introuvables ailleurs à Nice, un accueil agréable et de très bons conseils.</p>
+                <p class="review-meta">Avis de décembre 2026</p>
+              </article>
+            </div>
+            <div class="review-controls">
+              <button type="button" class="review-button" data-step="-1" aria-label="Avis précédent">←</button>
+              <button type="button" class="review-button" data-step="1" aria-label="Avis suivant">→</button>
+            </div>
+          </div>
             <a class="directions" href="https://www.google.com/search?q=artefact+boutique+maps&amp;si=APenkKm7iecQ4G6P-TsbSMFKIQtv3EFIqRAFw-i8uEbk55Z-_8vixXpzdrBY4nfRoLAnBDTNw6TQez52svoGeAyYU--09PDYv3KCtKpravsKpdRtBm2iCC8%3D">Lire les avis originaux sur Google</a>
-          <p class="review-note">Source : Google, consulté le <time datetime="2026-10-12">12 octobre 2026</time>. Synthèse des trois avis, sans reproduction des textes. La note et le nombre d’avis ne sont pas actualisés automatiquement. Google indique que les avis ne sont pas vérifiés.</p>
+          <p class="review-note">Source : Google, consulté le <time datetime="2026-12-18">18 décembre 2026</time>. Synthèse des avis avec commentaire, sans reproduction des textes ni des noms. La note et le nombre d’avis ne sont pas actualisés automatiquement. Google indique que les avis ne sont pas vérifiés.</p>
         </div>
       </section>
       <section class="info-section" id="horaires" aria-labelledby="hours-title">
@@ -162,13 +295,10 @@
         <h2 id="hours-title">Horaires d’ouverture</h2>
         <table class="hours" aria-labelledby="hours-title">
           <tbody>
-            <tr><th scope="row">Lundi</th><td>Fermé</td></tr>
-            <tr><th scope="row">Mardi</th><td>11:00–19:00</td></tr>
-            <tr><th scope="row">Mercredi</th><td>11:00–19:00</td></tr>
-            <tr><th scope="row">Jeudi</th><td>11:00–19:00</td></tr>
-            <tr><th scope="row">Vendredi</th><td>15:00–20:00</td></tr>
-            <tr><th scope="row">Samedi</th><td>14:00–20:00</td></tr>
-            <tr><th scope="row">Dimanche</th><td>14:00–20:00</td></tr>
+            <tr><th scope="row">Lundi à jeudi</th><td>11:30–19:30</td></tr>
+            <tr><th scope="row">Vendredi</th><td>15:00–19:30</td></tr>
+            <tr><th scope="row">Samedi</th><td>14:00–19:30</td></tr>
+            <tr><th scope="row">Dimanche</th><td>Fermé</td></tr>
           </tbody>
         </table>
         <p class="hours-signature">Artefact Parfumerie · Nice</p>
@@ -177,7 +307,7 @@
       </section>
       <section class="visit" id="boutique" aria-labelledby="visit-title">
         <h2 id="visit-title">Nous trouver</h2>
-        <address><strong>Artefact Parfumerie</strong><br>9 rue de Rivoli, Nice, France</address>
+        <address><strong>Artefact Parfumerie</strong><br>9 rue de Rivoli, 06000 Nice, France</address>
         <p>À seulement deux minutes de l’Hôtel Negresco et du bord de mer.</p>
         <a class="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=9+rue+de+Rivoli+Nice+France">Obtenir l’itinéraire sur Google Maps</a>
         <iframe
@@ -193,12 +323,30 @@
       <section class="info-section" id="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <p class="contact-text">Retrouvez-nous au 9 rue de Rivoli à Nice. Consultez nos horaires avant votre visite ou préparez votre itinéraire.</p>
+        <p class="contact-text">Pour toute demande de renseignements, appelez-nous au <a href="tel:+33984809050">09 84 80 90 50</a>.</p>
         <div class="contact-actions">
           <a class="directions" href="#horaires">Consulter les horaires</a>
           <a class="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=9+rue+de+Rivoli+Nice+France">Obtenir l’itinéraire sur Google Maps</a>
         </div>
       </section>
     </main>
-    <footer class="signature">Artefact Parfumerie · 9 rue de Rivoli, Nice</footer>
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Artefact Parfumerie</p>
+          <address>9 rue de Rivoli<br>06000 Nice, France</address>
+        </div>
+        <div>
+          <p class="footer-title">Suivez-nous</p>
+          <a href="https://www.instagram.com/artefactparfumerie/" target="_blank" rel="noopener">Instagram<span class="visually-hidden"> (nouvel onglet)</span></a>
+          <a href="https://www.tiktok.com/@artefact.parfumerie" target="_blank" rel="noopener">TikTok<span class="visually-hidden"> (nouvel onglet)</span></a>
+        </div>
+        <div>
+          <p class="footer-title">Informations</p>
+          <a href="#mentions-legales">Mentions légales</a>
+          <a href="#confidentialite">Politique de confidentialité</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
